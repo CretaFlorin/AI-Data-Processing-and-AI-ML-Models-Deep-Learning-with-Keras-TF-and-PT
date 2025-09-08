@@ -26,4 +26,3 @@ for emotion_folder in os.listdir(TRAIN_PATH):
             }
         )
 
-print(train_images[10004])
