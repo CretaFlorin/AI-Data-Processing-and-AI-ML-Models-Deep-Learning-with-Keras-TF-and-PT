@@ -4,3 +4,4 @@ matplotlib
 tensorflow
 opencv-python
 scikit-learn
+jupyter-lab
